@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Morning Brief — Tue, 29 Dec 2026</title>
+  <meta name="description" content="Mobile Previews, Trust Cracks &amp; Quiet Craft — Tuesday, 29 December 2026 IST edition of The Morning Brief.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F4F6F8;
+      --ink: #11151B;
+      --ink-secondary: #2B3440;
+      --ink-muted: #3E4856;
+      --filtered-ink: #465160;
+      --hairline: #CBD2D9;
+      --hairline-strong: #11151B;
+      --vermilion: #C84B31;
+      --vermilion-aaa: #8F2C18;
+      --cobalt: #1E40AF;
+      --cobalt-aaa: #163085;
+      --teal: #1F6F78;
+      --teal-aaa: #145058;
+      --dark-bg: #14181F;
+      --dark-ink: #F2F4F7;
+      --dark-secondary: #C6CDD8;
+      --dark-rule: #343C4A;
+      --coral: #F5A08B;
+      --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-deck: "Instrument Serif", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--cobalt-aaa);
+      outline-offset: 2px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: max(12px, 0.88em);
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Top bar */
+    .topbar {
+      padding: 1.1rem 0 0.85rem;
+      border-bottom: 1px solid var(--hairline-strong);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem 1.25rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .topbar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.9rem;
+    }
+
+    .back-link {
+      color: var(--cobalt-aaa);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+      font-weight: 500;
+      padding-bottom: 1px;
+    }
+
+    .back-link:hover {
+      color: var(--vermilion-aaa);
+    }
+
+    .topbar-counts {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    /* Masthead */
+    header.masthead {
+      padding: 2.75rem 0 2.5rem;
+      border-bottom: 2px solid var(--hairline-strong);
+    }
+
+    .masthead-kicker {
+      margin: 0 0 0.45rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--vermilion-aaa);
+      font-weight: 600;
+    }
+
+    h1.masthead-title {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(2.85rem, 7vw, 5.1rem);
+      font-weight: 700;
+      line-height: 0.97;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .edition-deck {
+      margin: 0;
+      max-width: 52rem;
+      font-family: var(--font-deck);
+      font-style: italic;
+      font-size: clamp(1.4rem, 2.7vw, 1.92rem);
+      line-height: 1.3;
+      color: var(--ink-secondary);
+    }
+
+    /* Shared section chrome */
+    section.brief-section {
+      padding: 3rem 0;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem 1.5rem;
+      padding-bottom: 0.85rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.6vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Story typography */
+    .story-index {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--vermilion-aaa);
+      margin: 0 0 0.45rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .story-meta {
+      margin: 0.75rem 0 0;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .story-meta .pts {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .story-meta .sep {
+      margin: 0 0.42rem;
+    }
+
+    .story-meta a {
+      color: var(--cobalt-aaa);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .story-meta a:hover {
+      color: var(--vermilion-aaa);
+    }
+
+    /* Inline links in summaries */
+    .lead-summary a,
+    .ai-cell p.summary a,
+    .ledger-body p a {
+      color: var(--cobalt-aaa);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .lead-summary a:hover,
+    .ai-cell p.summary a:hover,
+    .ledger-body p a:hover {
+      color: var(--vermilion-aaa);
+    }
+
+    /* AI News Lead + 2-column grid */
+    .ai-lead {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 2rem 3rem;
+      align-items: start;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .ai-lead h3 {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+    }
+
+    .ai-lead h3 a {
+      text-decoration: none;
+    }
+
+    .ai-lead h3 a:hover {
+      color: var(--vermilion-aaa);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .ai-lead .lead-summary {
+      margin: 0;
+      font-size: 1.04rem;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+    }
+
+    .metric-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0 1.25rem;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--hairline);
+      padding: 1.1rem 0;
+      margin-top: 0.4rem;
+    }
+
+    .metric-item + .metric-item {
+      border-left: 1px solid var(--hairline);
+      padding-left: 1.1rem;
+    }
+
+    .metric-value {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: clamp(1.3rem, 2.2vw, 1.68rem);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    .metric-label {
+      display: block;
+      margin-top: 0.35rem;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      line-height: 1.35;
+      color: var(--ink-muted);
+    }
+
+    .metric-note {
+      margin: 0.7rem 0 0;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .metric-note a {
+      color: var(--cobalt-aaa);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ai-cell {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .ai-cell:nth-child(odd) {
+      padding-right: 2rem;
+      border-right: 1px solid var(--hairline);
+    }
+
+    .ai-cell:nth-child(even) {
+      padding-left: 2rem;
+    }
+
+    .ai-cell:nth-last-child(-n+2) {
+      border-bottom: 0;
+      padding-bottom: 0.25rem;
+    }
+
+    .ai-cell h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.16rem;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+    }
+
+    .ai-cell h3 a {
+      text-decoration: none;
+    }
+
+    .ai-cell h3 a:hover {
+      color: var(--vermilion-aaa);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .ai-cell p.summary {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.56;
+      color: var(--ink-secondary);
+    }
+
+    /* HN Signal Chart */
+    .chart-block {
+      padding-bottom: 2.25rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .chart-takeaway {
+      margin: 0 0 0.45rem;
+      font-family: var(--font-sans);
+      font-size: 1.18rem;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .chart-caption {
+      margin: 0 0 1.25rem;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.4rem;
+      margin: 0 0 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .legend-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      display: inline-block;
+      flex: none;
+    }
+
+    .chart-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 0.25rem;
+    }
+
+    .signal-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      min-width: 960px;
+    }
+
+    /* HN 10 two-column ledger */
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 3rem;
+    }
+
+    .ledger-item {
+      display: grid;
+      grid-template-columns: 2.8rem minmax(0, 1fr);
+      gap: 0 1rem;
+      padding: 1.4rem 0;
+      border-bottom: 1px solid var(--hairline);
+      align-items: start;
+    }
+
+    .ledger-item:nth-last-child(-n+2) {
+      border-bottom: 0;
+      padding-bottom: 0.25rem;
+    }
+
+    .ledger-index {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.45rem;
+      padding-top: 0.15rem;
+    }
+
+    .rank-num {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .topic-swatch {
+      width: 22px;
+      height: 3px;
+      display: block;
+    }
+
+    .topic-swatch--ai { background: var(--vermilion); }
+    .topic-swatch--systems { background: var(--cobalt); }
+    .topic-swatch--hardware { background: var(--ink-secondary); }
+    .topic-swatch--science { background: var(--teal); }
+
+    .ledger-body h3 {
+      margin: 0 0 0.45rem;
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+    }
+
+    .ledger-body h3 a {
+      text-decoration: none;
+    }
+
+    .ledger-body h3 a:hover {
+      color: var(--vermilion-aaa);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .ledger-body p {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.54;
+      color: var(--ink-secondary);
+    }
+
+    /* Worth Exploring — full-bleed dark charcoal band */
+    section.dark-band {
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      padding: 3.5rem 0;
+      border-bottom: 0;
+    }
+
+    section.dark-band .section-head {
+      border-bottom-color: var(--dark-rule);
+    }
+
+    section.dark-band .section-head h2 {
+      color: var(--dark-ink);
+    }
+
+    section.dark-band .section-eyebrow {
+      color: var(--coral);
+    }
+
+    .triptych {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+    }
+
+    .triptych-item {
+      padding: 0 1.75rem;
+    }
+
+    .triptych-item:first-child {
+      padding-left: 0;
+    }
+
+    .triptych-item:last-child {
+      padding-right: 0;
+    }
+
+    .triptych-item + .triptych-item {
+      border-left: 1px solid var(--dark-rule);
+    }
+
+    .triptych-num {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--coral);
+    }
+
+    .triptych-item h3 {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      color: var(--dark-ink);
+    }
+
+    .triptych-item h3 a {
+      text-decoration: none;
+    }
+
+    .triptych-item h3 a:hover {
+      color: var(--coral);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .triptych-item p.summary {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.58;
+      color: var(--dark-secondary);
+    }
+
+    .triptych-item .story-meta {
+      color: var(--dark-secondary);
+    }
+
+    .triptych-item .story-meta .pts {
+      color: var(--dark-ink);
+    }
+
+    .triptych-item .story-meta a {
+      color: var(--coral);
+    }
+
+    section.dark-band a:focus-visible {
+      outline-color: var(--coral);
+    }
+
+    /* For You — asymmetric 4/8 split spotlight */
+    .split-spotlight {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 2rem 3.5rem;
+      align-items: start;
+    }
+
+    .spotlight-context h2 {
+      margin: 0 0 0.6rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.4vw, 2.3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.08;
+    }
+
+    .spotlight-context p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.58;
+      color: var(--ink-muted);
+    }
+
+    .spotlight-list {
+      border-top: 2px solid var(--ink);
+    }
+
+    .spotlight-item {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .spotlight-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0.25rem;
+    }
+
+    .interest-tags {
+      margin: 0 0 0.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .interest-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--vermilion-aaa);
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+    }
+
+    .spotlight-item h3 {
+      margin: 0 0 0.45rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    .spotlight-item h3 a {
+      text-decoration: none;
+    }
+
+    .spotlight-item h3 a:hover {
+      color: var(--vermilion-aaa);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .spotlight-item p.summary {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.56;
+      color: var(--ink-secondary);
+    }
+
+    /* Filtered & Colophon */
+    footer.edition-footer {
+      padding: 2.5rem 0 4rem;
+    }
+
+    .filtered-line {
+      margin: 0 0 1.75rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 0.86rem;
+      line-height: 1.7;
+      color: var(--filtered-ink);
+    }
+
+    .filtered-label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin-right: 0.35rem;
+    }
+
+    .filtered-line a {
+      color: var(--filtered-ink);
+      text-decoration: underline;
+      text-decoration-color: #9AA5B1;
+      text-underline-offset: 2px;
+    }
+
+    .filtered-line a:hover {
+      color: var(--ink);
+      text-decoration-color: var(--ink);
+    }
+
+    .colophon {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      line-height: 1.7;
+      color: var(--ink-muted);
+    }
+
+    .colophon p {
+      margin: 0 0 0.65rem;
+    }
+
+    .colophon p:last-child {
+      margin-bottom: 0;
+    }
+
+    .colophon a {
+      color: var(--cobalt-aaa);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 860px) {
+      .ai-lead {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .triptych {
+        grid-template-columns: 1fr;
+      }
+
+      .triptych-item {
+        padding: 1.5rem 0;
+      }
+
+      .triptych-item:first-child {
+        padding-top: 0;
+      }
+
+      .triptych-item:last-child {
+        padding-bottom: 0;
+      }
+
+      .triptych-item + .triptych-item {
+        border-left: 0;
+        border-top: 1px solid var(--dark-rule);
+      }
+
+      .split-spotlight {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 1.1rem;
+      }
+
+      header.masthead {
+        padding: 2rem 0 2rem;
+      }
+
+      .ai-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ai-cell:nth-child(odd) {
+        padding-right: 0;
+        border-right: 0;
+      }
+
+      .ai-cell:nth-child(even) {
+        padding-left: 0;
+      }
+
+      .ai-cell:nth-last-child(-n+2) {
+        border-bottom: 1px solid var(--hairline);
+        padding-bottom: 1.75rem;
+      }
+
+      .ai-cell:last-child {
+        border-bottom: 0;
+        padding-bottom: 0.25rem;
+      }
+
+      .ledger-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ledger-item:nth-last-child(-n+2) {
+        border-bottom: 1px solid var(--hairline);
+        padding-bottom: 1.4rem;
+      }
+
+      .ledger-item:last-child {
+        border-bottom: 0;
+        padding-bottom: 0.25rem;
+      }
+
+      .metric-strip {
+        gap: 0 0.75rem;
+      }
+
+      .metric-item + .metric-item {
+        padding-left: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="topbar-left">
+        <a class="back-link" href="../">&larr; All Editions</a>
+        <span aria-hidden="true">·</span>
+        <time datetime="2026-12-29">Tue, 29 Dec 2026 · IST</time>
+      </div>
+      <div class="topbar-counts">5 AI · 10 HN · 3 Worth Exploring · 1 For You</div>
+    </div>
+
+    <header class="masthead">
+      <p class="masthead-kicker">Daily Editorial Broadsheet · Asia/Kolkata</p>
+      <h1 class="masthead-title">The Morning Brief</h1>
+      <p class="edition-deck">OpenAI brings live iPhone previews to Codex Cloud and faces investor scrutiny over a $1T+ IPO while AWS manages OpenAI agents, Reflection halves Beam 1.0’s GPU footprint, and Hacker News weighs builder burnout and trust in frontier labs.</p>
+    </header>
+  </div>
+
+  <main>
+    <div class="container">
+      <!-- 1. AI News -->
+      <section class="brief-section" id="ai-news" aria-labelledby="ai-news-heading">
+        <div class="section-head">
+          <h2 id="ai-news-heading">AI News</h2>
+          <span class="section-eyebrow">28 Dec 05:30 IST &ndash; 29 Dec 07:09 IST · 5 developments</span>
+        </div>
+
+        <article class="ai-lead">
+          <div>
+            <p class="story-index">AI #1 · Product &amp; Developer Tools</p>
+            <h3><a href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener noreferrer">OpenAI adds live iPhone and iPad app previews to Codex Cloud</a></h3>
+            <p class="lead-summary">OpenAI rolled out browser-based live previews for iPhone and iPad apps inside Codex Cloud, letting ChatGPT Plus, Pro, and Business users describe and iterate on a SwiftUI subset directly from chat with no Xcode setup (<a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener noreferrer">9to5Mac</a> notes the demo editing <code>Tricks.swift</code> for a snowboarding game). Android and Apple Watch previews are not supported, and building, signing, or installing a native app still requires a Mac with Xcode.</p>
+            <p class="story-meta">
+              <span>help.openai.com</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Updated 28 Dec 2026</span>
+            </p>
+          </div>
+
+          <div>
+            <div class="metric-strip" aria-label="Codex Cloud preview highlights">
+              <div class="metric-item">
+                <span class="metric-value">3 plans</span>
+                <span class="metric-label">Plus, Pro &amp; Business with Codex Cloud access</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">7 days</span>
+                <span class="metric-label">Default saved VM state recovery window</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">2 targets</span>
+                <span class="metric-label">iPhone &amp; iPad browser preview (SwiftUI subset)</span>
+              </div>
+            </div>
+            <p class="metric-note">Sources: <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener noreferrer">OpenAI Help Center</a> &amp; <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener noreferrer">9to5Mac</a> (28 Dec 2026). Private preview links do not install native apps.</p>
+          </div>
+        </article>
+
+        <div class="ai-grid">
+          <article class="ai-cell">
+            <p class="story-index">AI #2 · Cloud &amp; Agents</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" target="_blank" rel="noopener noreferrer">AWS previews Amazon Bedrock Managed Agents for OpenAI</a></h3>
+            <p class="summary">Published 28 December, Amazon Bedrock Managed Agents (BMA) runs OpenAI’s Codex harness as a managed service with durable multi-day sessions, context compaction, optional <code>multi_agent</code> orchestration, Skills (<code>SKILL.md</code>), local and remote MCP tools via AgentCore gateway, and IAM/SigV4/CloudTrail controls. Preview carries no separate BMA fee beyond standard model inference and AWS compute charges across <code>none</code>, <code>self_hosted</code>, and <code>aws_bedrock_agentcore</code> environments.</p>
+            <p class="story-meta">
+              <span>aws.amazon.com</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>28 Dec 2026</span>
+            </p>
+          </article>
+
+          <article class="ai-cell">
+            <p class="story-index">AI #3 · Inference &amp; Open Weights</p>
+            <h3><a href="https://mlq.ai/news/reflection-says-beam-10-now-serves-its-1m-context-on-half-the-gpus/" target="_blank" rel="noopener noreferrer">Reflection AI cuts Beam 1.0’s 1M-context GPU footprint in half</a></h3>
+            <p class="summary">In a 28 December engineering post co-written with NVIDIA and the SGLang, vLLM, and TokenSpeed teams (summarized via MLQ.ai), Reflection said quantized FP8 (469 GiB) and NVFP4 (~274 GiB) checkpoints shrink the 501B model from 934 GiB in BF16—fitting its full 1M-token context on 4 NVIDIA B300 GPUs instead of 8 while keeping 99.93% and 98.98% of BF16’s median score across 22 self-reported benchmarks. An open DFlash2 speculative-decoding drafter is reported at 1.96&ndash;3.03&times; faster single-request decoding.</p>
+            <p class="story-meta">
+              <span>mlq.ai</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>28 Dec 2026</span>
+            </p>
+          </article>
+
+          <article class="ai-cell">
+            <p class="story-index">AI #4 · Industry &amp; Capital</p>
+            <h3><a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a" target="_blank" rel="noopener noreferrer">Investors press OpenAI to prove revenue case before potential $1T+ IPO</a></h3>
+            <p class="summary">Per the Financial Times (paywalled; summarized via <a href="https://dealroom.co/news/185140-openai-must-prove-revenue-case-to-justify-1t-ipo-investors-say/" target="_blank" rel="noopener noreferrer">Dealroom</a>), growth slowed after OpenAI reached $50B annualized in summer, missing internal Q4 targets while burning $13.5B last quarter against ~$600B in compute commitments through 2030. With investors balking at a $1.25T round ahead of a targeted H1 2027 IPO, president Greg Brockman shifted priority to top-line revenue—pointing to custom models, ads, and potential sales of its Broadcom-built Jalapeño chip.</p>
+            <p class="story-meta">
+              <span>ft.com</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>28 Dec 2026</span>
+            </p>
+          </article>
+
+          <article class="ai-cell">
+            <p class="story-index">AI #5 · Research Access</p>
+            <h3><a href="https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits" target="_blank" rel="noopener noreferrer">EleutherAI expects to swap Claude for Gemini over Anthropic’s research limits</a></h3>
+            <p class="summary">Two months after buying Claude org-wide, AI safety group EleutherAI plans to test Gemini next month, telling <em>The Information</em> (paywalled; summarized via TNW) that Opus 5.6’s 21 December pretraining-research blocks—and quieter training changes—were “the last nail in the coffin.” CMU’s Chenyan Xiong canceled Claude subscriptions and SNU’s Martin Steinegger shifted toward open weights; Anthropic says the limits do not apply to its own internal research models.</p>
+            <p class="story-meta">
+              <span>thenextweb.com</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>28 Dec 2026</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. HN Signal Chart + HN 10 -->
+      <section class="brief-section" id="hn-10" aria-labelledby="hn-10-heading">
+        <div class="section-head">
+          <h2 id="hn-10-heading">HN 10</h2>
+          <span class="section-eyebrow">2026-12-28 UTC archive (p.1) · Top 10 eligible by points</span>
+        </div>
+
+        <div class="chart-block">
+          <p class="chart-takeaway">Two threads—builder burnout and an Anthropic research dispute—drew 55% of the HN 10’s points.</p>
+          <p class="chart-caption">Verified search-indexed point counts for the ten highest-upvoted eligible stories from page 1 of the official 2026-12-28 UTC front-page archive (28 Dec 05:30 &ndash; 29 Dec 05:30 IST), excluding permanently filtered topics and stories reserved for For You.</p>
+          <div class="chart-legend" aria-label="Topic color legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#C84B31" aria-hidden="true"></span>AI &amp; Lab Trust</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#1E40AF" aria-hidden="true"></span>Systems &amp; UX</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#2B3440" aria-hidden="true"></span>Hardware &amp; OS</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#1F6F78" aria-hidden="true"></span>Culture, Craft &amp; Science</span>
+          </div>
+          <div class="chart-scroll">
+            <svg class="signal-svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Verified Hacker News points for the HN 10 stories</title>
+<desc id="chart-desc">Horizontal bar chart comparing verified Hacker News point counts across the ten highest-ranked eligible stories from page 1 of the 2026-12-28 UTC front-page archive, led by I’m Exhausted at 1,985 points and Anthropic research claim at 1,738 points.</desc>
+<line x1="312.0" y1="20" x2="312.0" y2="366" stroke="#CBD2D9" stroke-width="1" stroke-dasharray=""/>
+<text x="312.0" y="388" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12.5">0</text>
+<line x1="445.0" y1="20" x2="445.0" y2="366" stroke="#CBD2D9" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="445.0" y="388" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12.5">500</text>
+<line x1="578.0" y1="20" x2="578.0" y2="366" stroke="#CBD2D9" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="578.0" y="388" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12.5">1,000</text>
+<line x1="711.0" y1="20" x2="711.0" y2="366" stroke="#CBD2D9" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="711.0" y="388" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12.5">1,500</text>
+<line x1="844.0" y1="20" x2="844.0" y2="366" stroke="#CBD2D9" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="844.0" y="388" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12.5">2,000</text>
+<text x="578.0" y="420" text-anchor="middle" fill="#3E4856" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="0.06em">VERIFIED HN POINTS (SEARCH-INDEXED SNAPSHOT, 28–29 DEC 2026)</text>
+<text x="296" y="44" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">01 · I’m Exhausted</text>
+<rect x="312" y="30" width="528.0" height="19" rx="2" fill="#1F6F78"/>
+<text x="850.0" y="44" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">1,985</text>
+<text x="296" y="78" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">02 · Anthropic research claim</text>
+<rect x="312" y="64" width="462.3" height="19" rx="2" fill="#C84B31"/>
+<text x="784.3" y="78" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">1,738</text>
+<text x="296" y="112" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">03 · Writing Leads to Thinking</text>
+<rect x="312" y="98" width="209.9" height="19" rx="2" fill="#1F6F78"/>
+<text x="531.9" y="112" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">789</text>
+<text x="296" y="146" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">04 · M4 Max on Linux (2.8×)</text>
+<rect x="312" y="132" width="195.8" height="19" rx="2" fill="#2B3440"/>
+<text x="517.8" y="146" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">736</text>
+<text x="296" y="180" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">05 · Missing bee nutrients (15×)</text>
+<rect x="312" y="166" width="101.6" height="19" rx="2" fill="#1F6F78"/>
+<text x="423.6" y="180" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">382</text>
+<text x="296" y="214" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">06 · Ask HN: Holiday builds</text>
+<rect x="312" y="200" width="66.2" height="19" rx="2" fill="#1F6F78"/>
+<text x="388.2" y="214" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">249</text>
+<text x="296" y="248" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">07 · 1968 nuclear-test photo</text>
+<rect x="312" y="234" width="63.3" height="19" rx="2" fill="#C84B31"/>
+<text x="385.3" y="248" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">238</text>
+<text x="296" y="282" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">08 · Why people skip RSS</text>
+<rect x="312" y="268" width="58.0" height="19" rx="2" fill="#1E40AF"/>
+<text x="380.0" y="282" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">218</text>
+<text x="296" y="316" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">09 · FastAPI native MCP</text>
+<rect x="312" y="302" width="52.4" height="19" rx="2" fill="#C84B31"/>
+<text x="374.4" y="316" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">197</text>
+<text x="296" y="350" text-anchor="end" fill="#11151B" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">10 · Joining Thinking Machines</text>
+<rect x="312" y="336" width="50.3" height="19" rx="2" fill="#C84B31"/>
+<text x="372.3" y="350" fill="#11151B" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500">189</text>
+</svg>
+          </div>
+        </div>
+
+        <div class="ledger-grid">
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">01</span>
+            <span class="topic-swatch topic-swatch--science" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://news.ycombinator.com/item?id=51083345" target="_blank" rel="noopener noreferrer">I&#x27;m Exhausted</a></h3>
+            <p>In a candid self-post, <code>eayurt</code> describes feeling drained by constant pressure to ship apps even during downtime, pointing away from AI itself toward human urgency and herd mentality as the deeper cause.</p>
+            <p class="story-meta"><span>Ask / HN post</span><span class="sep" aria-hidden="true">·</span><span class="pts">1,985 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51083345" target="_blank" rel="noopener noreferrer">828 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">02</span>
+            <span class="topic-swatch topic-swatch--ai" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank" rel="noopener noreferrer">Anthropic is stealing researchers&#x27; work and banning their accounts?</a></h3>
+            <p>This viral X post extrapolates beyond a Yonhap report on Seoul National University biologist Martin Steinegger, who said Anthropic emails showed “noticeable overlap” with unpublished ideas entered into Claude and stopped using it—while stating he cannot prove causation. A fact-check on <a href="https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026" target="_blank" rel="noopener noreferrer">explainx.ai</a> found no confirmed account bans or “worldwide” scope, though separate Exploration Grant terms are non-confidential.</p>
+            <p class="story-meta"><span>twitter.com/centendwiz</span><span class="sep" aria-hidden="true">·</span><span class="pts">1,738 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51086611" target="_blank" rel="noopener noreferrer">510 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">03</span>
+            <span class="topic-swatch topic-swatch--science" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" target="_blank" rel="noopener noreferrer">Writing Leads to Thinking</a></h3>
+            <p>Historian Lynn Hunt’s February 2010 essay argues that the act of writing generates ideas rather than simply transcribing finished thought, sharing practical habits—including her “radish rule” for facing a blank screen—and framing clear writing as a lifelong skill.</p>
+            <p class="story-meta"><span>historians.org</span><span class="sep" aria-hidden="true">·</span><span class="pts">789 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51081074" target="_blank" rel="noopener noreferrer">186 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">04</span>
+            <span class="topic-swatch topic-swatch--hardware" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank" rel="noopener noreferrer">M4 Max on Linux: up to 2.8× the battery life</a></h3>
+            <p>Per <a href="https://mlq.ai/news/18-linux-fixes-lift-apple-m4-laptop-battery-life-28x-and-halve-idle-draw/" target="_blank" rel="noopener noreferrer">MLQ.ai’s breakdown</a> of Aurora Silicon’s benchmarks (primary page not directly accessible), 18 Linux 7.4 kernel, display-underlay, silicon power-gating, and Hyprland fixes cut power draw 32%–64% on a 16-inch M4 Max MacBook Pro at dim backlight (30/1000): static idle fell from 3.49 W to 2.38 W (half macOS’s 4.78 W) and windowed 1080p60 playback stretched projected runtime from 11.3 to 31.6 hours with no 3D loss (4,962 in glmark2).</p>
+            <p class="story-meta"><span>axxzywastaken.github.io</span><span class="sep" aria-hidden="true">·</span><span class="pts">736 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51080048" target="_blank" rel="noopener noreferrer">361 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">05</span>
+            <span class="topic-swatch topic-swatch--science" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://www.sciencedaily.com/releases/2026/12/261220203223.htm" target="_blank" rel="noopener noreferrer">Scientists found the missing nutrients bees need, boosting colonies up to 15x</a></h3>
+            <p>An Oxford-led team identified six essential pollen sterols and engineered yeast to produce them, helping honeybee colonies raise up to 15× more larvae to the pupal stage than control diets; field trials of a related complete feed later nearly halved winter colony losses.</p>
+            <p class="story-meta"><span>sciencedaily.com</span><span class="sep" aria-hidden="true">·</span><span class="pts">382 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51085572" target="_blank" rel="noopener noreferrer">121 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">06</span>
+            <span class="topic-swatch topic-swatch--science" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://news.ycombinator.com/item?id=51080177" target="_blank" rel="noopener noreferrer">Ask HN: What are you building in your Christmas holidays?</a></h3>
+            <p>Over 640 comments survey holiday projects ranging from a Commander Keen-inspired platformer and a free Palestinian embroidery (Tatreez) app (<code>tarrez.app</code>) to custom string-instrument tuners, a shared browser clipboard, and engineers choosing time off over shipping.</p>
+            <p class="story-meta"><span>Ask HN</span><span class="sep" aria-hidden="true">·</span><span class="pts">249 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51080177" target="_blank" rel="noopener noreferrer">647 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">07</span>
+            <span class="topic-swatch topic-swatch--ai" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html" target="_blank" rel="noopener noreferrer">A new A.I. find in a 1968 photo from space: The flash of a nuclear test</a></h3>
+            <p>Anthropic researcher Nitarshan Rajkumar says Claude Opus 5.6 flagged three consecutive Apollo 8 frames (<code>AS08-16-2650–2652</code>) containing a fading flash matching China’s 27 Dec 1968 nuclear test (NYT paywalled; details via Gizmodo/Digg reporting). Astrophysicist Jonathan McDowell called the evidence convincing, while analyst Ankit Panda noted a 90-second margin of error in his timing check.</p>
+            <p class="story-meta"><span>nytimes.com</span><span class="sep" aria-hidden="true">·</span><span class="pts">238 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51036649" target="_blank" rel="noopener noreferrer">87 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">08</span>
+            <span class="topic-swatch topic-swatch--systems" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://dynomight.net/feed-readers/" target="_blank" rel="noopener noreferrer">Why people don&#x27;t use RSS readers</a></h3>
+            <p>Dynomight argues feed readers stay niche because inbox-style UIs turn reading into a chore, proposing six design laws led by dropping unread counts and replacing a single flat stream with distinct views (original unreadable directly; grounded via daily.dev, Lion Reader, and the HN thread).</p>
+            <p class="story-meta"><span>dynomight.net</span><span class="sep" aria-hidden="true">·</span><span class="pts">218 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51080118" target="_blank" rel="noopener noreferrer">120 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">09</span>
+            <span class="topic-swatch topic-swatch--ai" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://fastapi.tiangolo.com/tutorial/mcp/" target="_blank" rel="noopener noreferrer">FastAPI now supports MCP (powered by FastMCP)</a></h3>
+            <p>FastAPI 0.169.0 (released 27 Dec) adds native Model Context Protocol support via <code>app.mcp()</code> and <code>@mcp.tool</code> over Streamable HTTP at <code>/mcp</code>, deriving schemas from type hints and docstrings—while warning that FastAPI <code>Depends()</code> auth does not apply to MCP tools, requiring explicit <code>app.mcp(auth=...)</code> and <code>MCPDepends</code>.</p>
+            <p class="story-meta"><span>fastapi.tiangolo.com</span><span class="sep" aria-hidden="true">·</span><span class="pts">197 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51086720" target="_blank" rel="noopener noreferrer">45 comments on HN</a></p>
+          </div>
+        </article>
+
+        <article class="ledger-item">
+          <div class="ledger-index">
+            <span class="rank-num">10</span>
+            <span class="topic-swatch topic-swatch--ai" aria-hidden="true"></span>
+          </div>
+          <div class="ledger-body">
+            <h3><a href="https://www.andyrdt.com/posts/joining-thinking-machines" target="_blank" rel="noopener noreferrer">Joining Thinking Machines</a></h3>
+            <p>Andy Arditi explains joining Thinking Machines’ safety team (22 Nov post), rejecting both the disempowering “machine god” frame and closed-lab conflicts of interest in favor of an intermediate paradigm combining baseline misuse safeguards with high user customizability.</p>
+            <p class="story-meta"><span>andyrdt.com</span><span class="sep" aria-hidden="true">·</span><span class="pts">189 pts</span><span class="sep" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51084032" target="_blank" rel="noopener noreferrer">71 comments on HN</a></p>
+          </div>
+        </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- 3. Worth Exploring (full-bleed dark charcoal band) -->
+    <section class="dark-band" id="worth-exploring" aria-labelledby="worth-exploring-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="worth-exploring-heading">Worth Exploring</h2>
+          <span class="section-eyebrow">3 independent editorial picks · Outside HN 10 &amp; For You</span>
+        </div>
+
+        <div class="triptych">
+          <article class="triptych-item">
+            <p class="triptych-num">Pick 01 · AI Governance</p>
+            <h3><a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/" target="_blank" rel="noopener noreferrer">AI in 2050: Three obsessions and a utopia</a></h3>
+            <p class="summary">In a 2 December essay looking back from 2050, Professor Bernhard Schölkopf FRS imagines society governing agentic AI via revocable agent passports, mandatory liability insurance, and energy taxes—freeing AI to build causal world models for individualized medicine and public policy.</p>
+            <p class="story-meta">
+              <span>royalsociety.org</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span class="pts">180 pts</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://news.ycombinator.com/item?id=51079804" target="_blank" rel="noopener noreferrer">148 comments on HN</a>
+            </p>
+          </article>
+
+          <article class="triptych-item">
+            <p class="triptych-num">Pick 02 · AI Evaluation</p>
+            <h3><a href="https://alexandershov.github.io/playing-chess-with-astra-and-fable/" target="_blank" rel="noopener noreferrer">Playing chess with Astra and Fable</a></h3>
+            <p class="summary">A rusty 2100-rated player beat Astra 6.2 by 3–2 (~1900 estimated Elo) and swept Fable 5.2 by 5–0 as it broke chess rules or UCI format in every game; both played strong openings but misanalyzed positions, and <code>litellm</code> fired an HTTP call on every import (grounded via daily.dev and HN comments).</p>
+            <p class="story-meta">
+              <span>alexandershov.github.io</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span class="pts">180 pts</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://news.ycombinator.com/item?id=51083908" target="_blank" rel="noopener noreferrer">90 comments on HN</a>
+            </p>
+          </article>
+
+          <article class="triptych-item">
+            <p class="triptych-num">Pick 03 · Earth Science</p>
+            <h3><a href="https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics" target="_blank" rel="noopener noreferrer">A 3.7B-year-old continental core in Botswana is rewriting plate tectonics</a></h3>
+            <p class="summary">Researchers studying Botswana’s April 2017 magnitude 6.5 quake found a 180-million-year-old fault reawakening inside the 3.7-billion-year-old Kalahari craton, challenging assumptions that ancient continental cores resist rifting—though HN commenters questioned the headline’s distance from known East African rift zones.</p>
+            <p class="story-meta">
+              <span>theguardian.com</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span class="pts">81 pts</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://news.ycombinator.com/item?id=51027024" target="_blank" rel="noopener noreferrer">7 comments on HN</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- 4. For You -->
+      <section class="brief-section" id="for-you" aria-labelledby="for-you-heading">
+        <div class="split-spotlight">
+          <div class="spotlight-context">
+            <p class="story-index">Permanent Interests · &ge;50 pts</p>
+            <h2 id="for-you-heading">For You</h2>
+            <p>All eligible stories from the accessible 2026-12-28 UTC Hacker News archive centrally matching <strong>Indie software</strong> or <strong>India</strong> with at least 50 verified points, ordered strictly by points. Zero retrieved entries matched India at &ge;50 points today.</p>
+          </div>
+
+          <div class="spotlight-list">
+            <article class="spotlight-item">
+              <div class="interest-tags">
+                <span class="interest-tag">Indie software</span>
+              </div>
+              <h3><a href="https://obryant.dev/p/little-software-factory/" target="_blank" rel="noopener noreferrer">My Little Software Factory</a></h3>
+              <p class="summary">Jacob O’Bryant walks through his single-node home server—<code>k3s</code>, Forgejo, a read-only Incus container for coding agents, ArgoCD, Tailscale, and DigitalOcean Spaces backups—powering indie apps Yakread, BudgetSWU, Platypub, and a budgeting tool, concluding that solo builders often get more mileage publishing design notes than packaging every internal tool.</p>
+              <p class="story-meta">
+                <span>obryant.dev</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span class="pts">142 pts</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <a href="https://news.ycombinator.com/item?id=51080911" target="_blank" rel="noopener noreferrer">64 comments on HN</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Filtered & Colophon -->
+      <footer class="edition-footer">
+        <p class="filtered-line"><span class="filtered-label">Filtered:</span> <a href="https://news.ycombinator.com/item?id=51080837" target="_blank" rel="noopener noreferrer">Anthropic engineer confirms putting a trojan in Claude Desktop</a>&nbsp;(2,828), <a href="https://news.ycombinator.com/item?id=51083354" target="_blank" rel="noopener noreferrer">US launches airstrikes on Cuba</a>&nbsp;(793), <a href="https://news.ycombinator.com/item?id=51090336" target="_blank" rel="noopener noreferrer">Claymation with Three.js</a>&nbsp;(525), <a href="https://news.ycombinator.com/item?id=51087429" target="_blank" rel="noopener noreferrer">OpenSSH 10.7</a>&nbsp;(476), <a href="https://news.ycombinator.com/item?id=51085372" target="_blank" rel="noopener noreferrer">I Give Up on Games</a>&nbsp;(448), <a href="https://news.ycombinator.com/item?id=51090466" target="_blank" rel="noopener noreferrer">Major breach of Ansible&#x27;s official registry</a>&nbsp;(417), <a href="https://news.ycombinator.com/item?id=51086663" target="_blank" rel="noopener noreferrer">SomebodyGPT – Humans Replace AI</a>&nbsp;(376), <a href="https://news.ycombinator.com/item?id=51086990" target="_blank" rel="noopener noreferrer">A SpaceX Odyssey: Hacking the Starlink User Terminal</a>&nbsp;(264), <a href="https://news.ycombinator.com/item?id=51079983" target="_blank" rel="noopener noreferrer">Ansible Galaxy down over 24 hours, no ETA for recovery</a>&nbsp;(242), <a href="https://news.ycombinator.com/item?id=51081476" target="_blank" rel="noopener noreferrer">University of Arizona Systems Down After Cybersecurity Incident</a>&nbsp;(226), <a href="https://news.ycombinator.com/item?id=51084462" target="_blank" rel="noopener noreferrer">NetHack 5.0.1</a>&nbsp;(217), <a href="https://news.ycombinator.com/item?id=51080492" target="_blank" rel="noopener noreferrer">Researchers use RH lean formalization to leap frog Qwens&#x27;s math abilities</a>&nbsp;(156), <a href="https://news.ycombinator.com/item?id=51081936" target="_blank" rel="noopener noreferrer">FM Radio Cartridge for Game Boy</a>&nbsp;(148).</p>
+
+        <div class="colophon">
+          <p><strong>Edition &amp; Windows:</strong> Published for Tue, 29 Dec 2026 (Asia/Kolkata, IST). Hacker News pool drawn from the official previous-UTC-day front-page archive (<a href="https://news.ycombinator.com/front?day=2026-12-28" target="_blank" rel="noopener noreferrer">news.ycombinator.com/front?day=2026-12-28</a>, covering 28 Dec 05:30 IST &ndash; 29 Dec 05:30 IST). <strong>Archive coverage limitation:</strong> This environment lacks direct outbound DNS/HTTP access, and the browsing tool only retrieved page 1 (30 items) of the archive; subsequent “More” pages (<code>p=2+</code>) were unreachable and could not be inspected. No fallback to Algolia or <code>/best</code> was used for eligibility. Point and comment counts reflect search-indexed HN item snapshots retrieved 28&ndash;29 Dec 2026 UTC (around 01:38 UTC / 07:08 IST). A flagged HN moderation meta-thread (<code>id=51080871</code>) regarding an unverified rumor was omitted from main sections and Filtered. AI News covers developments first announced between 28 Dec 2026 05:30 IST and 29 Dec 2026 07:09 IST; FastAPI 0.169.0 shipped on 27 Dec 2026 and therefore appears only in HN 10.</p>
+          <p><strong>Source &amp; Grounding Notes:</strong> Financial Times reporting on OpenAI’s IPO pressure (AI #4), <em>The Information</em>’s report on EleutherAI (AI #5), and the NYT Apollo 8 feature (HN #07) are paywalled and grounded via Dealroom, TNW, and Gizmodo/Digg summaries respectively. Reflection AI’s primary blog URL for Beam 1.0 (AI #3) was not returned by search and is linked via MLQ.ai. Primary pages for Aurora Feed (HN #04), Dynomight (HN #08), and <code>alexandershov.github.io</code> (Worth Exploring #02) were blocked from direct browsing and grounded via MLQ.ai, daily.dev, Lion Reader, and HN discussion threads. No JavaScript is used on this edition page.</p>
+          <p><a href="../">&larr; Back to All Editions</a></p>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
